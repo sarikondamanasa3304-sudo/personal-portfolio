@@ -1,105 +1,96 @@
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background: #f0f4f8;
+    background: linear-gradient(120deg, #74b9ff, #a29bfe);
+    margin: 0;
+    padding: 30px;
     text-align: center;
-    margin: 50px;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
 }
 
 h1 {
-    color: #2563eb;
+    color: #263b80;
 }
 
-h2 {
-    color: #333;
+.search {
+    margin: 25px 0;
 }
 
 input {
     padding: 12px;
-    width: 250px;
-    border-radius: 6px;
+    width: 60%;
     border: 1px solid #aaa;
+    border-radius: 8px;
 }
 
 button {
-    padding: 12px 20px;
-    background: #2563eb;
+    padding: 12px 18px;
+    background: #3867d6;
     color: white;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     cursor: pointer;
 }
 
 button:hover {
-    background: #1d4ed8;
+    background: #254a9b;
 }
 
+.weather-box {
+    background: #eef5ff;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
 
-
-.task-card {
-    background: white;
-    padding: 15px;
-    margin: 15px auto;
-    width: 350px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+.details {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.delete-btn {
-    background: #ef4444;
-    color: white;
-    padding: 8px 12px;
-    border-radius: 5px;
-    text-decoration: none;
-}
-
-.delete-btn:hover {
-    background: #dc2626;
-}
-
-
-
-input[type="checkbox"] {
-    width: 20px;
-    height: 20px;
-    padding: 0;
-    cursor: pointer;
-}
-
-.completed {
-    text-decoration: line-through;
-    color: gray;
-}
-
-
-.task-card {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    justify-content: space-around;
     flex-wrap: wrap;
 }
 
-.task-card button {
-    background: #16a34a;
-    padding: 8px 14px;
+.forecast {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.task-card button:hover {
-    background: #15803d;
+.day {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    min-width: 85px;
 }
 
-.task-card input[type="text"] {
-    width: 150px;
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+#message {
+    color: #c0392b;
 }
 
-.completed {
-    text-decoration: line-through;
-    color: gray;
+@media (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
 }

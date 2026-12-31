@@ -2,44 +2,52 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Task Management App</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Weather Forecast App</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
 
-    <h1>My Task Manager</h1>
+    <div class="container">
 
-    <form action="/add" method="POST">
-        <input type="text" name="task" placeholder="Enter your task" required>
-        <button type="submit">Add Task</button>
-    </form>
+        <h1>Weather Forecast App</h1>
+        <p>Check your city's weather</p>
 
-    <h2>My Tasks</h2>
+        <div class="search">
+            <input type="text" id="city"
+                   placeholder="Enter city name">
 
-    {% for task in tasks %}
-    <div class="task-card">
+            <button onclick="getWeather()">
+                Search
+            </button>
+        </div>
 
-        <form action="/complete/{{ task[0] }}" method="POST">
-            <input
-                type="checkbox"
-                name="completed"
-                value="1"
-                {% if task[2] %}checked{% endif %}
-                onchange="this.form.submit()"
-            >
-        </form>
+        <p id="message"></p>
 
-       <form action="/edit/{{ task[0] }}" method="POST">
-        <input type="text" name="task" value="{{ task[1] }}" required>
-        <button type="submit">Update</button>
-        </form>
+        <div id="weather" class="weather-box" hidden>
 
-        <a class="delete-btn" href="/delete/{{ task[0] }}">
-            Delete
-        </a>
+            <h2 id="cityName"></h2>
+            <h1 id="temperature"></h1>
+            <p id="condition"></p>
+
+            <div class="details">
+                <p>Humidity: <span id="humidity"></span></p>
+                <p>Feels like: <span id="feels"></span></p>
+                <p>Wind: <span id="wind"></span></p>
+            </div>
+
+            <h3>5-Day Forecast</h3>
+            <div id="forecast" class="forecast"></div>
+
+        </div>
 
     </div>
-    {% endfor %}
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 </html>
+
+
