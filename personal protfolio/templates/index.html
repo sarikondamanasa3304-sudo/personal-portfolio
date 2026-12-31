@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">My Portfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>Hello, I'm <span>Sarikonda Manasa</span></h1>
+            <h2>Python Developer | Web Developer</h2>
+            <p>Welcome to my personal portfolio website.
+               I enjoy creating websites and learning new technologies.</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am Sarikonda Manasa from Hyderabad, a passionate developer interested in Python,
+           web development, and building creative projects.
+           I enjoy learning new skills and improving my knowledge.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-list">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>MySQL</span>
+            <span>Git</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-card">
+    <h3>Task Management App</h3>
+    <p>A CRUD application to add, update, delete, and manage daily tasks using Python and Flask.</p>
+</div>
+
+<div class="project-card">
+    <h3>Personal Portfolio Website</h3>
+    <p>My personal portfolio to showcase my skills, projects, and contact information using Flask, HTML, and CSS.</p>
+</div>
+
+<div class="project-card">
+    <h3>Weather Forecast App</h3>
+    <p>A web application that shows live weather information for any city using a weather API.</p>
+</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: sarikondamanasa3304@gmail.com</p>
+        <p>Feel free to contact me for opportunities and collaboration.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Personal Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
